@@ -1808,7 +1808,7 @@ async function main() {
 
         <p class="about-note">Intended for research and educational use; not cleared as a medical device for clinical diagnosis.</p>
 
-<p><strong>Other d3e Brain MAP's</strong> <a href="https://aibolem.github.io/kml/kml/twindex.html" target="_blank" rel="TWINDEX_PARIS">TWINDEX_PARIS</a> Brain impulses at Classic Music Listerning; genetic way remembærung by Aibolem barionleg (view from side) && <a href="https://aibolem.github.io/kml/kml/moscow.html" target="_blank" rel="MOCKBAR">MOCKBAR</a> Brain impulses at Classic Music Listerning; genetic way remembærung by Aibolem barionleg  (view from over)</p>
+<p><strong>Other d3e Brain MAP's</strong> <a href="https://aibolem.github.io/kml/kml/twindex.html" target="_blank" rel="TWINDEX_PARIS">TWINDEX_PARIS</a> Brain impulses at Classic Music Listerning (view from side); genetic way remembærung by Aibolem barionleg  && <a href="https://aibolem.github.io/kml/kml/moscow.html" target="_blank" rel="MOCKBAR">MOCKBAR</a> Brain impulses at Classic Music Listerning (view from over); genetic way remembærung by Aibolem barionleg (Irakli Bardavelid3e)</p>
 
 
         <div class="about-links">
