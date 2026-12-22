@@ -1808,6 +1808,9 @@ async function main() {
 
         <p class="about-note">Intended for research and educational use; not cleared as a medical device for clinical diagnosis.</p>
 
+<p><strong>Other Brain MAP's</strong> TWINDEX_PARIS <a href="https://aibolem.github.io/kml/kml/twindex.html" target="_blank" rel="noopener noreferrer">Brain impulses at Classic Music Listerning; genetic way remembærung by Aibolem barionleg (view from side)</a> (<a href="https://aibolem.github.io/kml/kml/moscow.html" target="_blank" rel="MOCKBAR">MOCKBAR</a>) Brain impulses at Classic Music Listerning; genetic way remembærung by Aibolem barionleg  (view from over)</p>
+
+
         <div class="about-links">
           <button type="button" id="aboutOpenCiteBtn" class="about-inline-btn">Cite BrainChop</button>
           <a href="./v3/">Legacy BrainChop v3</a>
